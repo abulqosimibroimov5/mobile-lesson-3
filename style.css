@@ -113,3 +113,36 @@ grid-row: 4;
 .salom40 div:nth-child(n+7):nth-child(-n+16) {
     grid-row: span 2;
 }
+.salom41 {
+    display: grid;
+    grid-template-columns: 1fr 3fr 3fr;
+    grid-template-rows: 150px 200px 200px 150px;
+    gap: 15px;
+    padding: 20px;
+    background-color: #eaffea;
+}
+.salom41 div {
+    background-color: lime;
+    border: 3px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.salom42 {
+    grid-column: span 3;
+}
+
+.salom43 {
+    grid-row: span 2;
+}
+
+.salom44 {
+    grid-column: span 2;
+}
+
+.salom47 {
+    grid-column: span 3;
+}
