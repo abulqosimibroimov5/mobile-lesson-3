@@ -196,3 +196,24 @@ grid-row: 4;
 .salom57 {
      background-color: #ffdb83;
      }
+     .salom58 {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+.salom58 div {
+    background-color: gold;
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    padding: 20px;
+}
+
+.salom58 div:nth-child(-n+1) {
+    grid-column: span 12;
+}
+
+.salom58 div:nth-child(n+2):nth-child(-n+3) {
+    grid-column: span 6;
+}
