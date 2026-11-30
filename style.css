@@ -146,3 +146,53 @@ grid-row: 4;
 .salom47 {
     grid-column: span 3;
 }
+.salom48 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 120px);
+    gap: 12px;
+    padding: 30px;
+}
+
+.salom48 div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.salom49 {
+    grid-column: span 3;
+    background-color: #ed4d91;
+}
+
+.salom50 {
+     background-color: #ed3868;
+     }
+.salom51 {
+    grid-row: span 2;
+    background-color: #ffdb83;
+}
+.salom52 { 
+    background-color: #ed3868; 
+}
+.salom53 {
+    grid-row: span 2;
+    background-color: #c95780;
+}
+.salom54 { 
+    background-color: #8ac8d3; 
+}
+.salom55 {
+    grid-column: span 2;
+    background-color: coral;
+}
+.salom56 {
+    grid-column: span 2;
+    background-color: #49449c;
+}
+.salom57 {
+     background-color: #ffdb83;
+     }
